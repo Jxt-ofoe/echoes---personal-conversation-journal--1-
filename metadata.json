@@ -1,0 +1,7 @@
+{
+  "name": "Echoes - Personal Conversation Journal",
+  "description": "A calm, minimal, and private space to log meaningful conversations. All data is stored locally on your device with optional AI-powered reflections.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
